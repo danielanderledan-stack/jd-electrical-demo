@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7db7e8"/>
+      <stop offset="1" stop-color="#cfe4f4"/>
+    </linearGradient>
+    <linearGradient id="fence" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c3c8cd"/>
+      <stop offset="1" stop-color="#9aa1a8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#sky)"/>
+  <!-- tree line -->
+  <g fill="#5e7d52" opacity="0.85">
+    <ellipse cx="180" cy="330" rx="150" ry="90"/>
+    <ellipse cx="430" cy="300" rx="180" ry="110"/>
+    <ellipse cx="720" cy="320" rx="170" ry="100"/>
+    <ellipse cx="1010" cy="300" rx="190" ry="120"/>
+  </g>
+  <!-- colorbond fence -->
+  <rect x="0" y="360" width="1200" height="190" fill="url(#fence)"/>
+  <g stroke="#8b9299" stroke-width="3" opacity="0.6">
+    <line x1="0" y1="380" x2="1200" y2="380"/>
+    <line x1="0" y1="405" x2="1200" y2="405"/>
+    <line x1="0" y1="430" x2="1200" y2="430"/>
+    <line x1="0" y1="455" x2="1200" y2="455"/>
+    <line x1="0" y1="480" x2="1200" y2="480"/>
+    <line x1="0" y1="505" x2="1200" y2="505"/>
+    <line x1="0" y1="530" x2="1200" y2="530"/>
+  </g>
+  <!-- grass -->
+  <rect x="0" y="550" width="1200" height="160" fill="#6ea24a"/>
+  <rect x="0" y="550" width="1200" height="160" fill="#5c9440" opacity="0.4"/>
+  <!-- dirt -->
+  <rect x="0" y="690" width="1200" height="110" fill="#c8a36a"/>
+  <text x="600" y="770" font-family="Inter,Arial,sans-serif" font-size="22" fill="#7a6740"
+        text-anchor="middle" opacity="0.8">placeholder — replace with images/background.jpg</text>
+</svg>

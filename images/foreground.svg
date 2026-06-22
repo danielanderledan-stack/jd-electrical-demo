@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" preserveAspectRatio="xMidYMax meet">
+  <defs>
+    <linearGradient id="van" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dfe4ea"/>
+    </linearGradient>
+  </defs>
+
+  <!-- excavator (left) -->
+  <g transform="translate(70,210)">
+    <rect x="0" y="150" width="210" height="34" rx="10" fill="#2b2f36"/>
+    <rect x="30" y="60" width="120" height="95" rx="12" fill="#1ec3d6"/>
+    <rect x="50" y="78" width="70" height="48" rx="6" fill="#0d2b33" opacity="0.8"/>
+    <path d="M140 90 q120 -40 150 70" stroke="#1ec3d6" stroke-width="18" fill="none" stroke-linecap="round"/>
+    <path d="M290 160 l40 30 -70 20 z" fill="#3a3f47"/>
+  </g>
+
+  <!-- van (centre) -->
+  <g transform="translate(420,150)">
+    <rect x="0" y="40" width="380" height="170" rx="22" fill="url(#van)" stroke="#c2c8d0" stroke-width="2"/>
+    <rect x="40" y="60" width="120" height="80" rx="10" fill="#aebfce" opacity="0.7"/>
+    <rect x="60" y="95" width="250" height="70" rx="8" fill="#1e6bff"/>
+    <text x="185" y="142" font-family="Inter,Arial" font-weight="800" font-size="44"
+          fill="#fff" text-anchor="middle">JD</text>
+    <circle cx="95" cy="215" r="34" fill="#23272e"/>
+    <circle cx="95" cy="215" r="15" fill="#5b6470"/>
+    <circle cx="300" cy="215" r="34" fill="#23272e"/>
+    <circle cx="300" cy="215" r="15" fill="#5b6470"/>
+  </g>
+
+  <!-- skid steer (right) -->
+  <g transform="translate(880,250)">
+    <rect x="0" y="110" width="190" height="40" rx="10" fill="#2b2f36"/>
+    <rect x="40" y="40" width="110" height="80" rx="12" fill="#d23b3b"/>
+    <rect x="58" y="55" width="60" height="45" rx="6" fill="#3a0e0e" opacity="0.75"/>
+    <path d="M40 100 l-44 18 0 28 44 0 z" fill="#3a3f47"/>
+  </g>
+
+  <text x="600" y="545" font-family="Inter,Arial,sans-serif" font-size="20" fill="#5a6270"
+        text-anchor="middle">placeholder — replace with images/foreground.png (transparent)</text>
+</svg>
